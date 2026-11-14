@@ -1,0 +1,19 @@
+# Syncthing for NAS Drive, separate from any other Syncthing on the NAS.
+# Deployed by «nasdrive configurar» into ${NAS_COMPOSE_DIR}; values come from .env.
+services:
+  syncthing:
+    image: syncthing/syncthing:1.29
+    container_name: nas-drive-syncthing
+    hostname: nas-drive
+    restart: unless-stopped
+    environment:
+      - PUID=${NAS_UID:-1000}
+      - PGID=${NAS_GID:-10}
+      - STNODEFAULTFOLDER=1
+    ports:
+      - "127.0.0.1:${GUI_PORT:-8386}:8384"   # API/web panel, only reachable from the NAS itself
+      - "${SYNC_PORT:-22001}:22000/tcp"
+      - "${SYNC_PORT:-22001}:22000/udp"
+    volumes:
+      - ./config:/var/syncthing/config
+      - ${DATA_PATH:?set DATA_PATH in .env}:/var/syncthing/Drive

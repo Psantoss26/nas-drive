@@ -1,0 +1,5 @@
+# ~/.config/nas-drive/config.toml — all keys are optional.
+nas_host = "nas"                          # SSH host of the NAS (laptop: "nas-remoto")
+nas_path = "/volume4/PC-Linux/Drive"      # shared folder on the NAS
+local_path = "~/NAS"                      # local copy on this machine
+versions_days = 30                        # how long replaced/deleted files are kept in .stversions

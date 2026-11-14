@@ -1,0 +1,13 @@
+[Unit]
+Description=NAS Drive: publica el estado de la sincronización para la barra superior
+After=syncthing.service
+Wants=syncthing.service
+
+[Service]
+ExecStart=%h/.local/bin/nasdrive servicio
+Restart=always
+RestartSec=10
+Nice=10
+
+[Install]
+WantedBy=default.target

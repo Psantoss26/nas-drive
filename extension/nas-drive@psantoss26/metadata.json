@@ -1,0 +1,10 @@
+{
+  "uuid": "nas-drive@psantoss26",
+  "name": "NAS Drive",
+  "description": "Top-bar status for NAS Drive, a OneDrive-like two-way sync between a NAS folder and a local folder (Syncthing engine): sync now, open folder, pause and resolve conflicts.",
+  "shell-version": [
+    "50"
+  ],
+  "version": 1,
+  "url": "https://github.com/Psantoss26/nas-drive"
+}
