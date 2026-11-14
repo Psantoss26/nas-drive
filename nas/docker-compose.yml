@@ -2,7 +2,7 @@
 # Deployed by «nasdrive configurar» into ${NAS_COMPOSE_DIR}; values come from .env.
 services:
   syncthing:
-    image: syncthing/syncthing:1.29
+    image: syncthing/syncthing:2
     container_name: nas-drive-syncthing
     hostname: nas-drive
     restart: unless-stopped
