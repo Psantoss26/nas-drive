@@ -59,3 +59,7 @@ extension. It is safe to run again.
 ```bash
 python3 -m unittest discover -s tests
 ```
+
+## License
+
+[MIT](LICENSE)
